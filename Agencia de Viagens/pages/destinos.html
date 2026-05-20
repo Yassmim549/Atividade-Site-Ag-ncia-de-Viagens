@@ -1,0 +1,165 @@
+# HTML — destinos.html
+
+```html
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinos | Viagens Paraíso</title>
+    <link rel="stylesheet" href="../css/destinos.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2>Viagens Paraíso</h2>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../pages/fernandoNoronha.html">Fernando de Noronha</a></li>
+                <li><a href="../pages/destinos.html" class="ativo">Destinos</a></li>
+                <li><a href="../pages/contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="banner">
+            <h1>Nossos Destinos</h1>
+            <p>Explore os lugares mais incríveis do mundo com roteiros exclusivos e experiências inesquecíveis.</p>
+        </section>
+
+        <section class="pesquisa">
+            <input type="text" placeholder="Buscar destinos...">
+            <select>
+                <option selected>Todas as Regiões</option>
+                <option>América do Sul</option>
+                <option>Europa</option>
+                <option>Ásia</option>
+                <option>África</option>
+                <option>Oceania</option>
+            </select>
+        </section>
+
+        <section class="destaque">
+            <h2>Destinos em Destaque</h2>
+            <div class="cards-destinos">
+                <section class="card-destino">
+                    <figure>
+                        <img src="../assets/imagens/PraiaLeao.jpg" alt="Fernando de Noronha">
+                    </figure>
+                    <div class="info">
+                        <h3>Fernando de Noronha</h3>
+                        <span class="estrelas">★★★★★</span>
+                        <span class="localizacao">Brasil</span>
+                        <p>Arquipélago paradisíaco com praias intocadas e vida marinha abundante. 21 ilhas de origem vulcânica.
+                        </p>
+                        <div class="tags">
+                            <span>Praia</span>
+                            <span>Mergulho</span>
+                            <span>Natureza</span>
+                        </div>
+                        <strong>A partir de R$ 3.500</strong>
+                        <a href="../pages/fernandoNoronha.html">Ver Roteiro Completo</a>
+                    </div>
+                </section>
+
+                <section class="card-destino">
+                    <figure>
+                        <img src="../assets/imagens/Maldivas.jpg" alt="Maldivas">
+                    </figure>
+                    <div class="info">
+                        <h3>Maldivas</h3>
+                        <span class="estrelas">★★★★★</span>
+                        <span class="localizacao">Oceano Índico</span>
+                        <p>Ilhas tropicais com águas cristalinas e resorts de luxo sobre o mar. Destino perfeito para lua de mel.</p>
+                        <div class="tags">
+                            <span>Luxo</span>
+                            <span>Praia</span>
+                            <span>Romântico</span>
+                        </div>
+                        <strong>A partir de R$ 12.000</strong>
+                        <a href="../pages/contato.html">Solicitar Orçamento</a>
+                    </div>
+                </section>
+            </div>
+
+            <div class="outros">
+                <h2>Outros Destinos</h2>
+                <section class="card-destino">
+                    <figure>
+                        <img src="../assets/imagens/Santorini.jpg" alt="Santorini">
+                    </figure>
+                    <div class="info">
+                        <h3>Santorini</h3>
+                        <span class="estrelas">★★★★★</span>
+                        <span class="localizacao">Grécia</span>
+                        <p>Casas brancas com cúpulas azuis e pôr do sol inesquecível. Cultura rica e gastronomia excepcional.</p>
+                        <div class="tags">
+                            <span>Cultura</span>
+                            <span>Gastronomia</span>
+                            <span>Romântico</span>
+                        </div>
+                        <strong>A partir de R$ 8.500</strong>
+                        <a href="../pages/contato.html">Saiba Mais</a>
+                    </div>
+                </section>
+
+                <section class="card-destino">
+                    <figure>
+                        <img src="../assets/imagens/bali.jpg" alt="Bali">
+                    </figure>
+                    <div class="info">
+                        <h3>Bali</h3>
+                        <span class="estrelas">★★★★★</span>
+                        <span class="localizacao">Indonésia</span>
+                        <p>Ilha dos deuses com templos milenares, praias paradisíacas e cultura espiritual única.</p>
+                        <div class="tags">
+                            <span>Aventura</span>
+                            <span>Praia</span>
+                            <span>Cultura</span>
+                        </div>
+                        <strong>A partir de R$ 6.800</strong>
+                        <a href="../pages/contato.html">Saiba Mais</a>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <section class="beneficios">
+            <h2>Por que viajar conosco?</h2>
+            <div class="cards-beneficios">
+                <section class="beneficio">
+                    <div class="icone">✈️</div>
+                    <h3>Experiência</h3>
+                    <p>Mais de 15 anos criando viagens inesquecíveis para milhares de clientes.</p>
+                </section>
+
+                <section class="beneficio">
+                    <div class="icone">🌍</div>
+                    <h3>Roteiros Exclusivos</h3>
+                    <p>Pacotes personalizados para diferentes estilos de viajantes.</p>
+                </section>
+
+                <section class="beneficio">
+                    <div class="icone">💰</div>
+                    <h3>Melhor Preço</h3>
+                    <p>Parcerias especiais garantem preços acessíveis e benefícios exclusivos.</p>
+                </section>
+            </div>
+        </section>
+
+        <section class="entre-contato">
+            <h2>Encontrou seu destino dos sonhos?</h2>
+            <p>Entre em contato conosco e comece sua próxima aventura.</p>
+            <a href="../pages/contato.html">Fale Conosco</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy 2026 Viagens Paraíso - Sua agência de viagens dos sonhos</p>
+    </footer>
+
+</body>
+</html>

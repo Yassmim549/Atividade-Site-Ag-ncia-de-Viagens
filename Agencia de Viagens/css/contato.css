@@ -1,0 +1,232 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7fb;
+    color: #333;
+    line-height: 1.7;
+}
+header{
+    background-color: white;
+    padding: 20px 8%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav h2{
+    color: rgb(72, 112, 243);
+    font-size: 28px;
+}
+nav ul{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+nav a{
+    text-decoration: none;
+    color: rgb(107, 107, 107);
+    font-weight: bold;
+    transition: 0.3s;
+}
+nav a:hover, .ativo{
+    color: rgb(72, 112, 243);
+}
+.banner-contato{
+    background: linear-gradient(135deg, rgb(72, 112, 243), rgb(35, 58, 145));
+    color: white;
+    text-align: center;
+    padding: 110px 20px;
+}
+.banner-contato h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+.banner-contato p{
+    max-width: 700px;
+    margin: auto;
+    font-size: 22px;
+}
+.informacoes-contato{
+    width: 85%;
+    margin: 50px auto 80px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+    gap: 25px;
+}
+.card-contato{
+    background-color: white;
+    padding: 35px;
+    border-radius: 18px;
+    text-align: center;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+}
+.card-contato:hover{
+    transform: translateY(-8px);
+}
+.card-contato h3{
+    color: rgb(72, 112, 243);
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+.card-contato p{
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.card-contato span{
+    color: #666;
+}
+.formulario-contato{
+    padding: 0 8% 90px;
+    text-align: center;
+}
+.formulario-contato h2{
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+.subtitulo{
+    color: #666;
+    margin-bottom: 50px;
+}
+form{
+    background-color: white;
+    max-width: 850px;
+    margin: auto;
+    padding: 45px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+form h3{
+    color: rgb(72, 112, 243);
+    font-size: 32px;
+}
+form p{
+    color: #666;
+    margin-bottom: 10px;
+}
+input, select, textarea{
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #dcdcdc;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+input:focus, select:focus, textarea:focus{
+    border-color: rgb(72, 112, 243);
+}
+textarea{
+    min-height: 180px;
+    resize: vertical;
+}
+button{
+    background-color: rgb(72, 112, 243);
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover{
+    background-color: rgb(48, 85, 204);
+}
+.perguntas{
+    background-color: white;
+    padding: 80px 8%;
+}
+.perguntas h2{
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 50px;
+}
+.pergunta{
+    background-color: #f5f7fb;
+    padding: 30px;
+    border-left: 6px solid rgb(72, 112, 243);
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+.pergunta h3{
+    color: rgb(72, 112, 243);
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+.pergunta p{
+    color: #666;
+}
+.escritorio{
+    text-align: center;
+    padding: 90px 20px;
+}
+.escritorio h2{
+    font-size: 38px;
+    margin-bottom: 20px;
+    color: rgb(72, 112, 243);
+}
+.escritorio p{
+    font-size: 20px;
+    color: #666;
+}
+footer{
+    background-color: #111827;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+@media(max-width: 900px){
+    nav{
+        flex-direction: column;
+        gap: 20px;
+    }
+    nav ul{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .banner-contato h1{
+        font-size: 45px;
+    }
+    .banner-contato p{
+        font-size: 18px;
+    }
+    .formulario-contato h2, .perguntas h2{
+        font-size: 34px;
+    }
+}
+@media(max-width: 600px){
+    .banner-contato h1{
+        font-size: 35px;
+    }
+    form{
+        padding: 30px 20px;
+    }
+    form h3{
+        font-size: 26px;
+    }
+    .informacoes-contato{
+        width: 92%;
+    }
+    .escritorio h2{
+        font-size: 30px;
+    }
+    .escritorio p{
+        font-size: 18px;
+    }
+}

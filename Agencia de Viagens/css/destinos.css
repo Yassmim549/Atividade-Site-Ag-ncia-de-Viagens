@@ -1,0 +1,279 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7fb;
+    color: #333;
+    line-height: 1.7;
+}
+header{
+    background-color: white;
+    padding: 20px 8%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav h2{
+    color: rgb(72, 112, 243);
+    font-size: 28px;
+}
+nav ul{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    align-items: center;
+}
+nav a{
+    text-decoration: none;
+    color: rgb(107, 107, 107);
+    font-weight: bold;
+    transition: 0.3s;
+}
+nav a:hover, .ativo{
+    color: rgb(72, 112, 243);
+}
+.banner{
+    background: linear-gradient(135deg, rgb(72, 112, 243), rgb(35, 58, 145));
+    color: white;
+    text-align: center;
+    padding: 110px 20px;
+}
+.banner h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+.banner p{
+    max-width: 750px;
+    margin: auto;
+    font-size: 22px;
+}
+.pesquisa{
+    background-color: white;
+    width: 85%;
+    margin: -40px auto 70px auto;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.pesquisa input, .pesquisa select{
+    padding: 15px;
+    border: 1px solid #dcdcdc;
+    border-radius: 10px;
+    font-size: 16px;
+    width: 300px;
+    outline: none;
+}
+.pesquisa input:focus, .pesquisa select:focus{
+    border-color: rgb(72, 112, 243);
+}
+.destaque{
+    padding: 0 8% 80px;
+}
+.destaque h2, .outros h2{
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+.cards-destinos, .outros{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px,1fr));
+    gap: 30px;
+}
+.outros{
+    margin-top: 80px;
+}
+.outros h2{
+    grid-column: 1/-1;
+}
+.card-destino{
+    background-color: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card-destino figure{
+    overflow: hidden;
+}
+.card-destino img{
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+.card-destino img:hover{
+    transform: scale(1.1);
+}
+.info{
+    padding: 30px;
+}
+.info h3{
+    color: rgb(72, 112, 243);
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+.estrelas{
+    color: gold;
+    display: block;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+.localizacao{
+    display: block;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+.info p{
+    color: #666;
+    margin-bottom: 20px;
+}
+.tags{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+.tags span{
+    background-color: rgb(72, 112, 243);
+    color: white;
+    padding: 8px 14px;
+    border-radius: 30px;
+    font-size: 14px;
+}
+.info strong{
+    display: block;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+.info a{
+    display: inline-block;
+    background-color: rgb(72, 112, 243);
+    color: white;
+    text-decoration: none;
+    padding: 14px 22px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.info a:hover{
+    background-color: rgb(48, 85, 204);
+}
+.beneficios{
+    background-color: white;
+    padding: 80px 8%;
+    text-align: center;
+}
+.beneficios h2{
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+.cards-beneficios{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 30px;
+}
+.beneficio{
+    background-color: #f5f7fb;
+    padding: 35px;
+    border-radius: 18px;
+    transition: 0.3s;
+}
+.beneficio:hover{
+    transform: translateY(-8px);
+}
+.icone{
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+.beneficio h3{
+    color: rgb(72, 112, 243);
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+.entre-contato{
+    background: linear-gradient(135deg, rgb(72, 112, 243), rgb(35, 58, 145));
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+.entre-contato h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.entre-contato p{
+    font-size: 20px;
+    margin-bottom: 35px;
+}
+.entre-contato a{
+    background-color: white;
+    color: rgb(72, 112, 243);
+    text-decoration: none;
+
+    padding: 15px 30px;
+    border-radius: 10px;
+
+    font-weight: bold;
+    transition: 0.3s;
+}
+.entre-contato a:hover{
+    background-color: #f0f0f0;
+}
+footer{
+    background-color: #111827;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width: 900px){
+    nav{
+        flex-direction: column;
+        gap: 20px;
+    }
+    nav ul{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .banner h1{
+        font-size: 45px;
+    }
+    .banner p{
+        font-size: 18px;
+    }
+}
+
+@media(max-width: 600px){
+    .banner h1{
+        font-size: 35px;
+    }
+    .pesquisa{
+        width: 92%;
+    }
+    .pesquisa input, .pesquisa select{
+        width: 100%;
+    }
+    .destaque h2, .outros h2, .beneficios h2, .entre-contato h2{
+        font-size: 30px;
+    }
+    .info h3{
+        font-size: 25px;
+    }
+    .entre-contato p{
+        font-size: 18px;
+    }
+}

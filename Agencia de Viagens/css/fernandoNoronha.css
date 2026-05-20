@@ -1,0 +1,420 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7fb;
+    color: #333;
+    line-height: 1.7;
+}
+header{
+    background-color: white;
+    padding: 20px 8%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav h2{
+    color: rgb(72, 112, 243);
+    font-size: 28px;
+}
+nav ul{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    align-items: center;
+}
+nav li a{
+    color: rgb(107, 107, 107);
+    font-weight: bold;
+    transition: 0.3s;
+}
+nav li a:hover{
+    color: rgb(72, 112, 243);
+}
+.ativo{
+    color: rgb(72, 112, 243);
+}
+a{
+    text-decoration: none;
+}
+
+/* HERO */
+
+.descubra{
+    position: relative;
+    min-height: 90vh;
+    overflow: hidden;
+}
+.descubra img{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.descubra .conteudo{
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 90vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+    background-color: rgba(0,0,0,0.45);
+    padding: 20px;
+}
+.conteudo span{
+    background-color: rgb(32, 187, 32);
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.conteudo h1{
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+.conteudo p{
+    font-size: 24px;
+}
+.dados{
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    z-index: 3;
+}
+.dados p{
+    background-color: rgba(255,255,255,0.9);
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    color: #333;
+}
+.informacoes{
+    padding: 80px 8%;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+.historia{
+    background-color: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+.historia h2{
+    font-size: 38px;
+    margin-bottom: 25px;
+    color: rgb(72, 112, 243);
+    text-align: center;
+}
+.historia p{
+    margin-bottom: 20px;
+    color: #555;
+    text-align: justify;
+}
+.info{
+    background-color: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    height: fit-content;
+}
+.info h3{
+    color: rgb(72, 112, 243);
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+.info p{
+    color: #666;
+}
+.pq-visitar{
+    padding: 80px 8%;
+    background-color: white;
+    text-align: center;
+}
+.pq-visitar h2{
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+.pq-visitar p{
+    background-color: #f5f7fb;
+    margin-bottom: 15px;
+    padding: 18px;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.pq-visitar p:hover{
+    transform: translateY(-5px);
+    background-color: rgb(72, 112, 243);
+    color: white;
+}
+.roteiro{
+    padding: 80px 8%;
+    text-align: center;
+}
+.roteiro h2{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.roteiro > p{
+    color: #666;
+    margin-bottom: 50px;
+}
+.dia{
+    background-color: white;
+    border-radius: 18px;
+    overflow: hidden;
+    margin-bottom: 35px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+.dia div{
+    background: linear-gradient(135deg, rgb(72, 112, 243), rgb(35, 58, 145));
+    color: white;
+    padding: 25px;
+}
+.dia div p{
+    font-size: 32px;
+    font-weight: bold;
+}
+.dia div span{
+    font-size: 18px;
+}
+.dia ul{
+    padding: 30px;
+    text-align: left;
+}
+.dia li{
+    margin-bottom: 15px;
+    color: #555;
+}
+.praias{
+    padding: 80px 8%;
+    background-color: white;
+}
+.praias h2{
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+.praia{
+    background-color: #f5f7fb;
+    padding: 30px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+.praia:hover{
+    transform: translateY(-5px);
+}
+.praia h3{
+    color: rgb(72, 112, 243);
+    margin-bottom: 10px;
+}
+.praia span{
+    font-weight: bold;
+    display: block;
+    margin-bottom: 15px;
+}
+.praia p{
+    color: #666;
+}
+.galeria{
+    padding: 80px 8%;
+    text-align: center;
+}
+.galeria h2{
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+.galeria{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+    gap: 25px;
+}
+.galeria h2{
+    grid-column: 1/-1;
+}
+.galeria figure{
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+.galeria img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+.galeria img:hover{
+    transform: scale(1.1);
+}
+.dicas{
+    padding: 80px 8%;
+    background-color: white;
+}
+.dicas h2{
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+.dica{
+    background-color: #f5f7fb;
+    padding: 30px;
+    border-left: 6px solid rgb(72, 112, 243);
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+.dica h3{
+    margin-bottom: 15px;
+    color: rgb(72, 112, 243);
+}
+.dica p{
+    color: #666;
+}
+.pacotes{
+    padding: 80px 8%;
+    text-align: center;
+}
+.pacotes h2{
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+.pacotes{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+    gap: 30px;
+}
+.pacotes h2{
+    grid-column: 1/-1;
+}
+.pacote{
+    background-color: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+.pacote:hover{
+    transform: translateY(-8px);
+}
+.pacote h3{
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: rgb(72, 112, 243);
+}
+.pacote span{
+    display: block;
+    margin-bottom: 15px;
+    color: #666;
+    font-weight: bold;
+}
+.pacote p{
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+.pacote ul{
+    list-style: none;
+    text-align: left;
+}
+.pacote li{
+    margin-bottom: 12px;
+    color: #555;
+}
+.popular{
+    border: 1px solid rgb(72, 112, 243);
+}
+.entre-contato{
+    background: linear-gradient(135deg, rgb(72, 112, 243), rgb(35, 58, 145));
+    color: white;
+    text-align: center;
+
+    padding: 90px 20px;
+}
+.entre-contato h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.entre-contato p{
+    margin-bottom: 35px;
+    font-size: 20px;
+}
+.entre-contato a{
+    background-color: white;
+    color: rgb(72, 112, 243);
+
+    padding: 15px 30px;
+    border-radius: 10px;
+
+    font-weight: bold;
+    transition: 0.3s;
+}
+.entre-contato a:hover{
+    background-color: #f0f0f0;
+}
+footer{
+    background-color: #111827;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+@media(max-width: 950px){
+    nav{
+        flex-direction: column;
+        gap: 20px;
+    }
+    nav ul{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .conteudo h1{
+        font-size: 48px;
+    }
+    .conteudo p{
+        font-size: 20px;
+    }
+    .informacoes{
+        grid-template-columns: 1fr;
+    }
+}
+@media(max-width: 600px){
+    .conteudo h1{
+        font-size: 38px;
+    }
+    .conteudo p{
+        font-size: 18px;
+    }
+    .dados{
+        flex-direction: column;
+        align-items: center;
+    }
+    .historia h2, .pq-visitar h2, .roteiro h2, .praias h2, .galeria h2, .dicas h2, .pacotes h2{
+        font-size: 30px;
+    }
+    .dia div p{
+        font-size: 26px;
+    }
+}
